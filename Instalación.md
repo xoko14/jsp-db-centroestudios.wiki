@@ -17,3 +17,5 @@ GRANT ALL PRIVILEGES ON 'centro_estudios'.* TO 'admin'@localhost;
 ```
 
 Por último, débense inicializar as táboas e vistas necesarias con este [código](https://github.com/xoko14/jsp-db-centroestudios/blob/master/src/main/resources/sql/init_db.sql). Opcionalmente, tamén dispoñemos de outro [código](https://github.com/xoko14/jsp-db-centroestudios/blob/master/src/main/resources/sql/insert_values.sql) para insertar datos de proba na base de datos.
+
+Unha vez realizados estos pasos xa se poderá poñer en marcha o servidor e traballar coa base de datos.
