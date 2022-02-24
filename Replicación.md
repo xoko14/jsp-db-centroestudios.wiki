@@ -1,6 +1,10 @@
 Para poder executar o proxecto é necesario ter un servidor de Tomcat. Recomendamos utilizar algún IDE que execute o código directamente no servidor como IntelliJ ou Netbeans.
 
-Utilizamos unha base de datos MariaDB. Para instalala visita [a web oficial](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.6.7).
+Pode funcionar con calquera base de datos soportada polo JDBC sempre que se edite o [código que crea a conexión coa base de datos](https://github.com/xoko14/jsp-db-centroestudios/tree/master/src/main/java/com/centroestudios/factory) e se utilice a mesma estructura de táboas.
+
+De todas formas, para facer funcionar o proxecto sen tocar nada do código hai que realizar os seguintes pasos:
+
+Primeiro, instalarase MariaDB dende [a web oficial](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.6.7).
 
 Unha vez instalada, créase a base de datos:
 ```sql
