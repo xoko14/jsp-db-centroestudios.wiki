@@ -23,3 +23,5 @@ GRANT ALL PRIVILEGES ON 'centro_estudios'.* TO 'admin'@localhost;
 Por último, débense inicializar as táboas e vistas necesarias con este [código](https://github.com/xoko14/jsp-db-centroestudios/blob/master/src/main/resources/sql/init_db.sql). Opcionalmente, tamén dispoñemos de outro [código](https://github.com/xoko14/jsp-db-centroestudios/blob/master/src/main/resources/sql/insert_values.sql) para insertar datos de proba na base de datos.
 
 Unha vez realizados estos pasos xa se poderá poñer en marcha o servidor e traballar coa base de datos.
+
+Ao executar hai que asegurarse de que non haxa outro servizo utilizando o porto das bases de datos MySQL como o propio MySQL. En caso afirmativo haberá que parar dito proceso e reiniciar o de MariaDB.
