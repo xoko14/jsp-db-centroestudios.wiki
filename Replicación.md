@@ -4,7 +4,7 @@ Pode funcionar con calquera base de datos soportada polo JDBC sempre que se edit
 
 De todas formas, para facer funcionar o proxecto sen tocar nada do código hai que realizar os seguintes pasos:
 
-Primeiro, instalarase MariaDB dende [a web oficial](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.6.7). Débese ter en conta que se durante a instalación se especifica un porto distinto ao 3306, deberase cambialo na dirección da base de datos en [`MariaDBDAOFactory.java`](https://github.com/xoko14/jsp-db-centroestudios/blob/master/src/main/java/com/centroestudios/factory/MariaDBDAOFactory.java)
+Primeiro, instalarase MariaDB dende [a web oficial](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.6.7). Débese ter en conta que se durante a instalación se especifica un porto distinto ao 3306, deberase especificalo na dirección da base de datos en [`MariaDBDAOFactory.java`](https://github.com/xoko14/jsp-db-centroestudios/blob/master/src/main/java/com/centroestudios/factory/MariaDBDAOFactory.java).
 
 Unha vez instalada, créase a base de datos:
 ```sql
